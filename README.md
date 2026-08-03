@@ -1,36 +1,37 @@
 # 👋 Hi there
 
-## I'm Moein — Software Developer
+## I'm Moein — iOS Developer & Computer Engineering Grad
 
-I build clean, reliable, and reusable software — and I like turning messy problems into
-simple tools that just work. I care about good architecture, code quality, and shipping
-things end-to-end.
+A Computer Engineering graduate building for Apple platforms. I love crafting iOS apps with
+**Swift & SwiftUI**, and I have a soft spot for **hardware-backed security** and **low-level
+networking** — the parts of an app most people never see. Always learning and leveling up.
 
 ---
 
 ### 💻 What I Work With
 
-I enjoy working close to the system, where apps meet the network. I build for Apple
-platforms with **Swift**, dig into **low-level networking**, and automate the boring parts
-so builds and releases take care of themselves.
+I like building where the app meets the system: clean **SwiftUI** on top, and solid, secure
+foundations underneath — Secure Enclave, App Attest, Network Extensions, and a bit of backend
+to tie it all together.
 
 ---
 
 ### 🛠 Tech Stack & Tools
 
-- **Swift / iOS** — app development, Network Extensions, Packet Tunnel providers
-- **Networking** — VPN, proxies, TCP/IP, packet handling
-- **Go** — building native libraries (gomobile / xcframeworks)
-- **CI/CD** — GitHub Actions, fully automated build & release pipelines
-- **Git / GitHub** — open-source workflows
+- **Swift / SwiftUI** — iOS app development
+- **Security** — Apple App Attest, Secure Enclave, hardware-backed API integrity
+- **Networking** — VPN, proxies, Network Extensions, packet tunnels
+- **Go** — native library builds (gomobile / xcframeworks)
+- **Backend & CI/CD** — Cloudflare Workers, GitHub Actions, automated releases
+- **Currently learning** — Java
 
 ---
 
 ### 🚀 Current Focus
 
-- Building clean, reusable **Swift packages**
-- **Automated** build & release pipelines that run themselves
-- Doing more in **open source**
+- Polishing **SwiftUI** apps end-to-end
+- Getting **hardware-backed security** right (App Attest, Secure Enclave)
+- Clean, reusable **open-source Swift packages** with pipelines that run themselves
 
 ---
 
@@ -43,6 +44,7 @@ developer to build on.
 
 ### 📫 Reach Me
 
+- **Telegram:** [@Sadraei_Moein](https://t.me/Sadraei_Moein)
 - **Email:** 2002.sadraei@gmail.com
 
 <sub>Thanks for stopping by 🙌</sub>
